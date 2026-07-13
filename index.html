@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claude AI for UX/UI Designers — The Complete Guide</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Nav Bar -->
+    <nav class="top-nav">
+        <div class="nav-content">
+            <div class="logo">
+                <i data-lucide="sparkles" class="logo-icon"></i>
+                <span>Shanzy Saleem</span>
+            </div>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">
+                <i data-lucide="sun" class="sun-icon"></i>
+                <i data-lucide="moon" class="moon-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <div class="layout-container">
+        <!-- Sidebar TOC -->
+        <aside class="sidebar">
+            <div class="toc-sticky">
+                <h3>Table of Contents</h3>
+                <ul id="toc-list">
+                    <li><a href="#hero">Start</a></li>
+                    <li><a href="#introduction">Introduction</a></li>
+                    <li><a href="#skill-1">Skill 1: Prompt Writing Basics</a></li>
+                    <li><a href="#skill-2">Skill 2: UX Research</a></li>
+                    <li><a href="#skill-3">Skill 3: Generating UI Copy</a></li>
+                    <li><a href="#skill-4">Skill 4: Claude + Figma Workflow</a></li>
+                    <li><a href="#skill-5">Skill 5: Design Critique</a></li>
+                    <li><a href="#skill-6">Skill 6: Rapid Wireframing</a></li>
+                    <li><a href="#skill-7">Skill 7: Accessibility Audits</a></li>
+                    <li><a href="#exercises">Practical Exercises</a></li>
+                    <li><a href="#recap">Cheat Sheet</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            
+            <!-- 1. Hero -->
+            <section id="hero" class="fade-in">
+                <div class="hero-content">
+                    <div class="hero-badge">The Complete Guide</div>
+                    <h1 class="gradient-text">Claude AI for UX/UI Designers</h1>
+                    <p class="byline">Written by <strong>Shanzy Saleem</strong></p>
+                    <p class="hero-description">
+                        Master the art of AI-assisted design. Discover how to leverage Claude AI to streamline your UX research, perfect your UI copy, generate rapid concepts, and elevate your entire design workflow. 
+                    </p>
+                    <div class="hero-meta">
+                        <span><i data-lucide="clock"></i> 12 min read</span>
+                        <span><i data-lucide="calendar"></i> July 2026</span>
+                    </div>
+                    <a href="#introduction" class="btn-primary">Start Reading <i data-lucide="arrow-down"></i></a>
+                </div>
+            </section>
+
+            <!-- 2. Introduction -->
+            <section id="introduction" class="fade-in">
+                <h2>Introduction: The AI-Powered Designer</h2>
+                <p>
+                    The landscape of UX/UI design is shifting. Artificial intelligence is no longer a futuristic concept—it's a practical, everyday tool that can amplify your creativity and productivity. As a designer, incorporating Claude AI into your workflow doesn't mean replacing your skills; it means supercharging them. 
+                </p>
+                <p>
+                    Claude excels at processing large amounts of qualitative data, generating structured feedback, and writing human-like copy. This guide will walk you through seven essential skills to seamlessly integrate Claude into your UX/UI process, from initial research to final usability audits.
+                </p>
+                <div class="callout tip-card">
+                    <div class="callout-icon"><i data-lucide="lightbulb"></i></div>
+                    <div class="callout-content">
+                        <h4>Pro Tip</h4>
+                        <p>Treat Claude as a highly capable junior designer or a brainstorming partner, rather than a magic wand that does all the work for you.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Skill 1: Prompt Writing -->
+            <section id="skill-1" class="fade-in">
+                <h2>Skill 1: Prompt Writing Basics for Designers</h2>
+                <p>
+                    The quality of Claude's output depends entirely on the quality of your prompt. As a designer, you need to provide context, specify the format, and define the persona Claude should adopt.
+                </p>
+                <p>A good design prompt includes:</p>
+                <ul>
+                    <li><strong>Role:</strong> "Act as a Senior UX Writer..."</li>
+                    <li><strong>Context:</strong> "I am designing a mobile app for plant care..."</li>
+                    <li><strong>Task:</strong> "Write 3 variations of an onboarding screen..."</li>
+                    <li><strong>Format:</strong> "Present this in a table..."</li>
+                </ul>
+                
+                <div class="prompt-box">
+                    <div class="prompt-header">
+                        <i data-lucide="terminal"></i> <span>Example Prompt: Setting the Stage</span>
+                    </div>
+                    <pre><code>Act as an expert UX Researcher. I am designing a fintech dashboard for freelancers. What are the top 5 pain points they experience when tracking invoices, and how can the UI address them? Please format the answer as a bulleted list with short explanations.</code></pre>
+                </div>
+            </section>
+
+            <!-- 4. Skill 2: UX Research -->
+            <section id="skill-2" class="fade-in">
+                <h2>Skill 2: UX Research & Persona Generation</h2>
+                <p>
+                    User research is foundational, but it can be time-consuming. While Claude cannot replace talking to real users, it can synthesize existing research, generate interview scripts, and create robust user personas based on demographic data you provide.
+                </p>
+                <p>
+                    You can feed Claude transcripts of user interviews and ask it to extract key themes, pain points, and user journey milestones.
+                </p>
+                
+                <div class="prompt-box">
+                    <div class="prompt-header">
+                        <i data-lucide="terminal"></i> <span>Example Prompt: Persona Generation</span>
+                    </div>
+                    <pre><code>Based on the context of a fitness tracking app aimed at busy working parents, generate two distinct user personas. Include their goals, frustrations, tech-savviness, and a typical user journey map for logging a 15-minute workout.</code></pre>
+                </div>
+            </section>
+
+            <!-- 5. Skill 3: Generating UI Copy -->
+            <section id="skill-3" class="fade-in">
+                <h2>Skill 3: Generating UI Copy & Microcopy</h2>
+                <p>
+                    "Lorem Ipsum" is dead. Designing with real, context-aware copy helps you validate your layouts earlier. Claude is exceptional at generating microcopy—button labels, empty states, error messages, and onboarding flows.
+                </p>
+                <p>
+                    You can even ask Claude to adjust the tone of voice (e.g., playful, professional, urgent) to match your brand guidelines.
+                </p>
+                
+                <div class="prompt-box">
+                    <div class="prompt-header">
+                        <i data-lucide="terminal"></i> <span>Example Prompt: Empty State Copy</span>
+                    </div>
+                    <pre><code>Write copy for an "Empty State" screen in a recipe app when the user hasn't saved any favorites yet. Include a catchy headline, a short supportive body text (max 2 sentences), and a primary call-to-action button label. The tone should be warm and encouraging.</code></pre>
+                </div>
+            </section>
+
+            <!-- 6. Skill 4: Claude + Figma Workflow -->
+            <section id="skill-4" class="fade-in">
+                <h2>Skill 4: Claude + Figma Workflow</h2>
+                <p>
+                    While Claude doesn't directly edit your Figma files (yet), it can act as the brain behind your design decisions. You can use Claude alongside Figma to structure your design system, generate JSON data to populate your designs, and document your components.
+                </p>
+                <div class="callout feature-card">
+                    <div class="callout-icon"><i data-lucide="figma"></i></div>
+                    <div class="callout-content">
+                        <h4>Workflow Idea: Design Tokens</h4>
+                        <p>Ask Claude to generate a comprehensive JSON structure for your design tokens (colors, typography, spacing) that you can then import into Figma using plugins.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Skill 5: Design Critique -->
+            <section id="skill-5" class="fade-in">
+                <h2>Skill 5: Design Critique & Feedback</h2>
+                <p>
+                    Sometimes you just need a second pair of eyes. By using Claude's vision capabilities, you can upload screenshots or wireframes and ask for structured critiques based on heuristic evaluations.
+                </p>
+                <p>
+                    Ask Claude to evaluate your design against standard UX laws (like Fitts's Law or Hick's Law) or specific design system guidelines.
+                </p>
+                
+                <div class="prompt-box">
+                    <div class="prompt-header">
+                        <i data-lucide="terminal"></i> <span>Example Prompt: Heuristic Evaluation</span>
+                    </div>
+                    <pre><code>[Attached: screenshot of checkout flow]
+Act as a Senior Product Designer. Please review this checkout screen based on Nielsen's 10 Usability Heuristics. Point out any friction points, contrast issues, or layout problems, and suggest actionable improvements.</code></pre>
+                </div>
+            </section>
+
+            <!-- 8. Skill 6: Rapid Wireframing -->
+            <section id="skill-6" class="fade-in">
+                <h2>Skill 6: Rapid Wireframing & Prototyping</h2>
+                <p>
+                    With Claude's Artifacts feature, you can go from an idea to a working prototype in seconds. You can ask Claude to write HTML/Tailwind/React code to visualize a layout concept before you ever open Figma.
+                </p>
+                <p>
+                    This is incredibly useful for validating structural ideas, responsive behavior, and interactive components quickly.
+                </p>
+                
+                <div class="prompt-box">
+                    <div class="prompt-header">
+                        <i data-lucide="terminal"></i> <span>Example Prompt: Code Prototype</span>
+                    </div>
+                    <pre><code>Create a functional React prototype of a pricing table with three tiers (Basic, Pro, Enterprise). Use modern, clean CSS with a toggle to switch between Monthly and Annual billing. Ensure the layout is responsive.</code></pre>
+                </div>
+            </section>
+
+            <!-- 9. Skill 7: Accessibility -->
+            <section id="skill-7" class="fade-in">
+                <h2>Skill 7: Accessibility & Usability Audits</h2>
+                <p>
+                    Accessibility shouldn't be an afterthought. Claude can help you audit your color palettes for WCAG compliance, suggest proper ARIA labels, and ensure your copy is inclusive.
+                </p>
+                <div class="callout warning-card">
+                    <div class="callout-icon"><i data-lucide="alert-triangle"></i></div>
+                    <div class="callout-content">
+                        <h4>Audit Reminder</h4>
+                        <p>While Claude is great at spotting obvious accessibility issues, always verify color contrast ratios with dedicated tools and test with real users using assistive technologies.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Exercises -->
+            <section id="exercises" class="fade-in">
+                <h2>Practical Exercises</h2>
+                <p>Ready to put this into practice? Try these three beginner exercises today.</p>
+                
+                <div class="exercise-grid">
+                    <div class="exercise-card">
+                        <div class="exercise-number">01</div>
+                        <h3>The Copywriter Swap</h3>
+                        <p>Take a screen you designed recently. Ask Claude to rewrite all the copy on that screen targeting a completely different demographic (e.g., from corporate professionals to Gen Z gamers). Notice how the layout might need to adapt.</p>
+                    </div>
+                    
+                    <div class="exercise-card">
+                        <div class="exercise-number">02</div>
+                        <h3>The Instant Persona</h3>
+                        <p>Invent a wild product idea (e.g., a dating app for dogs). Ask Claude to generate two detailed user personas, complete with pain points and motivations. Use these personas to sketch three core features.</p>
+                    </div>
+
+                    <div class="exercise-card">
+                        <div class="exercise-number">03</div>
+                        <h3>The Heuristic Check</h3>
+                        <p>Upload a screenshot of your favorite app to Claude. Ask it to identify 3 things the app does well in terms of UX, and 1 area where it violates a usability heuristic.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 11. Recap -->
+            <section id="recap" class="fade-in">
+                <h2>Quick Recap / Cheat Sheet</h2>
+                <div class="cheat-sheet">
+                    <div class="cheat-item">
+                        <strong>Role Prompting</strong>
+                        <span>Always start by giving Claude a role: "Act as a Senior UX Researcher..."</span>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>Microcopy Generation</strong>
+                        <span>Provide context, constraints (max chars), and tone of voice.</span>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>Critiques</strong>
+                        <span>Upload screenshots and ask for evaluations based on specific frameworks (Nielsen's Heuristics).</span>
+                    </div>
+                    <div class="cheat-item">
+                        <strong>Prototyping</strong>
+                        <span>Use Claude to generate HTML/CSS concepts to test responsive layouts quickly.</span>
+                    </div>
+                </div>
+            </section>
+            
+        </main>
+    </div>
+
+    <!-- 12. Footer -->
+    <footer id="footer">
+        <div class="footer-content">
+            <div class="footer-branding">
+                <i data-lucide="sparkles"></i>
+                <span>Shanzy Saleem</span>
+            </div>
+            <div class="footer-cta">
+                <p>Want to learn from my UX/UI experience? <a href="#" class="dm-link">DM me now!</a></p>
+            </div>
+            <p class="copyright">&copy; 2026 Shanzy Saleem. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
